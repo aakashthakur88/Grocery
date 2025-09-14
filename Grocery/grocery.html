@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- main parts of page  -->
+    <main>
+        <div class="top-header">
+            <div class="container">
+                <div class="top-content">
+                    <div class="top-flex">
+                        <li>
+                            <a href="aakashthakur1016@gmail.com"><i class="fa-solid fa-envelope"></i>aakashthakur1016@gmail.com</a>
+                            <a href="+977-9762127718"><i class="fa-solid fa-phone"></i>+977-9762127718</a>
+                        </li>
+                    </div>
+                    <div class="top-social">
+                        <ul>
+                            <li><a href="https://www.facebook.com/aakash.sharma.898643"><i class="fa-brands fa-facebook-f"></i></a></li>
+                            <li><a href="fa-brands fa-instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="fa-brands fa-twitter"><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href="fa-brands fa-linkedin-in"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                            
+                           
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <header class="header-main container">
+            <div class="container">
+                <div class="logo"><img src="images/logo.png" alt=""></div>
+                <div class="head-search">
+                    <form action="">
+                        <input type="text" placeholder="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </form>
+                </div>
+                <div class="header-icons">
+                    <ul>
+                        <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                        <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                        <li><a href=""><i class="fa-solid fa-cart-shopping"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+        <!--Creating navbar section-->
+        <nav class="navbar">
+            <div class="container text-center">
+                <ul>
+                    <li><a href="grocery.html">Home</a></li>
+                    <li><a href="Shop.html">Shop</a></li>
+                    <li><a href="Products.html">Products</a></li>
+                    <li><a href="Arrivals.html">Arriavls</a></li>
+                    <li><a href="Blogs">Blogs</a></li>
+                    <li><a href="Offers">Offers</a></li>
+                    <li><a href="About Us.html">About Us</a></li>
+                    <li><a href="Contact">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+        <!--creatimg banner parts  -->
+        <section class="banner" style="background-image: url(images/header-bg.png);">
+            <div class="container">
+                <div class="header-main-text">
+                    <h5>Exclusive Offer 20/- off</h5>
+                    <h1>A Diffrent Kind of Grocery Store</h1>
+                    <p>A healthy diet helps to protect against malnutrition in all its forms, as well as noncommunicable diseases (NCDs), including diabetes, heart disease, stroke and cancer. Unhealthy diet and lack of physical activity are leading global risks to health!</p>
+                    <div class="shop-btn mt-4"><a href="">Shop Now</a></div>
+                </div>
+            </div>
+        </section>
+        <!-- creating category parts-->
+        <section class="item-header py-5">
+            <div class="container flex gap">
+                <div class="text-center flex gap">
+                    <div class="items-header">
+                        <img src="https://tse4.mm.bing.net/th/id/OIP.XLV9qfxOTUf_tTDpteOYCQHaEo?r=0&w=1920&h=1200&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                        <h4>Vegatables</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="https://www.creativefabrica.com/wp-content/uploads/2024/04/27/Fruits-collectionfruits-pattern-Graphics-96359740-1.jpg" alt="">
+                        <h4>Fruits</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="images/bread.png" alt="">
+                        <h4>Breads</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="images/eggs.png" alt="">
+                        <h4>Eggs</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="images/seafish.png" alt="">
+                        <h4>Sea Foods</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="images/meat.png" alt="">
+                        <h4>Meat</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="images/juice.png" alt="">
+                        <h4>Juices</h4>
+                    </div>
+                    <div class="items-header">
+                        <img src="https://media.istockphoto.com/id/1317411294/photo/mango-fresh-mango-fruit-on-a-bamboo-sieve-over-dark-wooden-table-background.jpg?s=170667a&w=0&k=20&c=jcVuILNpV2JIG1Y8XvVjN69oU14XL82PBXVepGz_UXY=" alt="">
+                        <h4>mango</h4>
+                    </div>
+                    <div class="items-header  ">
+                        <img src="images/eggs.png" alt="">
+                        <h4>Eggs</h4>
+                    </div>
+                    <div class="items-header ">
+                        <img src="https://www.epicgardening.com/wp-content/uploads/2023/06/cabbage-growth-stages.jpeg" alt="">
+                        <h4>Green Leaves</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- lets make product section  -->
+        <section class="product-sec pb-5">
+            <div class="container">
+                <h2 class="title text-center py-5">Top Sell Products</h2>
+                <div class="product-slider">
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="https://th.bing.com/th/id/R.3e7cdb2e1d99cb2ae261260e6c6a160e?rik=O65oSR6nGOb66Q&riu=http%3a%2f%2fwww.justysproduce.com%2fimages%2fred_20onion.jpg&ehk=oiNwGTBCSn07MZr0tbCBsTiV6na4qVLeSwolSdkW0no%3d&risl=&pid=ImgRaw&r=0" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Onion</h5>
+                                <span class="price">$22.00</span>
+                                <div class="cart-btn"><a href="">Add to cart <i
+                                            class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                   
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="https://livneed.com/wp-content/uploads/2023/01/Screenshot-2023-01-14-at-1.30.24-PM.png" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Brinjal</h5>
+                                <span class="price">$22.00</span>
+                                <div class="cart-btn"><a href="">Add to cart <i
+                                            class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                    
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="https://www.veggycation.com.au/siteassets/veggycationvegetable/cauliflower.jpg" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Cauliflower</h5>
+                                <span class="price">$22.00</span>
+                                <div class="cart-btn"><a href="">Add to cart <i
+                                            class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                   
+                        <div class="product-box">
+                            <div class="pr-icons">
+                                <ul>
+                                    <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                    <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="pr-img">
+                                <img src="https://agtfoods.co.za/wp-content/uploads/2018/06/Japan-Radish_4-600x600.jpg" alt="">
+                            </div>
+                            <div class="pr-text">
+                                <h6>In Stock</h6>
+                                <h5>Raddish</h5>
+                                <span class="price">$22.00</span>
+                                <div class="cart-btn"><a href="">Add to cart <i
+                                            class="fa-solid fa-cart-shopping"></i></a></div>
+                            </div>
+                        </div>
+                   
+                </section>
+<!--small images when clicked it will become big  -->
+<h2 class="title text-center py-1">Top Sell Products</h2>
+<section class="container text-center">
+    <div class="con">
+        <img src="https://www.epicgardening.com/wp-content/uploads/2023/06/cabbage-growth-stages.jpeg" alt="">
+        <img src="https://www.epicgardening.com/wp-content/uploads/2023/06/cabbage-growth-stages.jpeg" alt="">
+        <img src="https://www.epicgardening.com/wp-content/uploads/2023/06/cabbage-growth-stages.jpeg" alt="">
+        <img src="https://www.epicgardening.com/wp-content/uploads/2023/06/cabbage-growth-stages.jpeg" alt="">
+    </div>
+</section>
+<br>
+
+        <!--creating two images section of weekend  -->
+        <section class="weekend py-2 container">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="weekend-main" style="background: url(images/weekend-3-back.jpg);">
+                            <div class="weekend-text">
+                                <h5>Weekend discount 40%</h5>
+                                <h3>Surprice Mix Bhuja and peas</h3>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="weekend-main" style="background: url(images/weekend-2-back.jpg);">
+                            <div class="weekend-text">
+                                <h5>Weekend discount 40%</h5>
+                                <h3>Peanuts Ruffs</h3>
+                               
+                            </div>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <!--  Creating  Product lists showing in one line -->
+        <section class="product-sec pb-5 container ">
+                <h2 class="title text-center">Today Arrivals Fresh </h2>
+                    <div class="col-lg-12">
+                        <div class="product-slider-2  mt-3">
+                            <div class="col-md-3">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="https://cdn.gokommerce.com/Odipappa/3LQ7NBAP_bfdgfdgfd-9-24-202154621PM.jpg" alt="">
+                                    </div>
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>Carrot</h5>
+                                        <span class="price">$22.00</span>
+                                        <div class="cart-btn"><a href="">Add to cart <i
+                                                    class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="https://media.istockphoto.com/id/1460993493/photo/close-up-1-bunch-of-bananas-golden-yellow-cavendish-banana-fruit.jpg?s=612x612&w=0&k=20&c=q6NeVrQoSmE3wwFdnWITZm2kkd8n84bNSvQ0dCgFLi0=" alt="">
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>Banana</h5>
+                                        <span class="price">$22.00</span>
+                                        <div class="cart-btn"><a href="">Add to cart <i
+                                                    class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+                                 <div class="col-md-3">
+                                <div class="product-box">
+                                    <div class="pr-icons">
+                                        <ul>
+                                            <li><a href=""><i class="fa-solid fa-user"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-heart"></i></a></li>
+                                            <li><a href=""><i class="fa-solid fa-eye"></i></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="pr-img">
+                                        <img src="https://tse2.mm.bing.net/th/id/OIP.GGq3HDsEJ9IcjLtXRDiHzgHaGD?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+                                    <div class="pr-text">
+                                        <h6>In Stock</h6>
+                                        <h5>Dragon Fruit</h5>
+                                        <span class="price">$22.00</span>
+                                        <div class="cart-btn"><a href="">Add to cart <i
+                                                    class="fa-solid fa-cart-shopping"></i></a></div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>                           
+        </section>
+        <!-- creating features section  -->
+        <section class="featured-sec py-5 container">
+            <div class="col-lg-12">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="featured-flex">
+                            <i class="fa-solid fa-box"></i>
+                            <p>Everyday Fresh Products</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="featured-flex">
+                            <i class="fa-solid fa-truck"></i>
+                            <p>Free Delivery</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="featured-flex">
+                            <i class="fa-solid fa-percent"></i>
+                            <p>Best Price Market</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="featured-flex">
+                            <i class="fa-solid fa-box"></i>
+                            <p>Safety Delivered</p>
+                        </div>
+                    </div>
+                </div>
+      </div>
+        </section>
+        <!-- creating background  -->
+        <section class="background mt-5">
+            <div class="container">
+                <div class="row">
+                        <div class="bg-text">
+                            <h3 class="text-center">Eat Healthy , Look Young , Feels Good! </h3>
+                            <p class="text-center">A healthy diet is a diet that maintains or improves overall health. A healthful diet provides the body with essential nutrition: water,<br> macronutrients such as protein, micronutrients such as vitamins, and adequate fibre and food energy.<br>
+                        A healthy diet may contain fruits, vegetables, and<br> whole grains, and may include little to no ultra-processed foods or sweetened beverages. </p>
+                            <p class="text-center">You can purchases different healthy foods & green vegetables</p>
+                            <div class="shop-btn mt-4 text-center"><a href="">Shop Now</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- making box section with image ,paragraph and some heading -->
+        <section class="box-sec py-5">
+            <div class="container">
+                <h2 class="title text-center">News & Articles</h2>
+                <div class="row mt-5">
+                    <div class="col-md-4">
+                        <div class="box-box">
+                            <div class="box-img"><img src="images/fish.jpg" alt=""></div>
+                            <div class="box-text">
+                                <h3>Best ways to reduce your belly fat with healthy eating !</h3>
+                                <p>Fried fish is a culinary staple that offers a satisfying crunch and flavorful experience. The breading, often a symphony of textures and flavors, can include cornmeal for a subtle sweetness and paprika for a savory kick.!</p>
+                                <div class="box-arrow">
+                                    <a href="">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="box-box">
+                            <div class="box-img"><img src="https://tse4.mm.bing.net/th/id/OIP.XLV9qfxOTUf_tTDpteOYCQHaEo?r=0&w=1920&h=1200&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></div>
+                            <div class="box-text">
+                                <h3>Best ways to reduce your belly fat with healthy eating !</h3>
+                                <p>Lettuce (Lactuca sativa) is an annual plant of the family Asteraceae mostly grown as a leaf vegetable. The leaves are most often used raw in green salads, although lettuce is also seen in other kinds of food, it can also be grilled.!</p>
+                                <div class="box-arrow">
+                                    <a href="">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="box">
+                            <div class="box-img"><img src="images/pumpkin.jpg" alt=""></div>
+                            <div class="box-text">
+                                <h3>Best ways to reduce your belly fat with healthy eating !</h3>
+                                <p>Pumpkin is a cultivar of a squash plant, most commonly of Cucurbita pepo, that is round, with smooth, slightly ribbed skin, and deep yellow to orange coloration. The thick shell contains the seeds and pulp. 
+!</p>
+                                <div class="box-arrow">
+                                    <a href="">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- footer part starting  -->
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="footer-img">
+                            <img src="images/footer.png" alt="">                      
+                            <div class="footer-social">
+                                <ul>
+                                    <li><a href="https://www.facebook.com/aakash.sharma.898643"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                    <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+                                    <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+                                    <li><a href=""><i class="fa-brands fa-linkedin-in"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-links ps-5">
+                            <h4>Useful Links</h4>
+                            <ul>
+                                <li><a href=""></i>Home</a></li>
+                                <li><a href=""></i>About</a></li>
+                                <li><a href=""></i>Service</a></li>
+                                <li><a href=""></i>Shop</a></li>
+                                <li><a href=""></i>Products</a></li>
+                                <li><a href=""></i>Categories</a></li>
+                                <li><a href=""></i>Offers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-links">
+                            <h4>Customers</h4>
+                            <ul>
+                                <li><a href=""></i>Shippemnts</a></li>
+                                <li><a href=""></i>Privacy</a></li>
+                                <li><a href=""></i>Order</a></li>
+                                <li><a href=""></i>Returen</a></li>
+                                <li><a href=""></i>Policies</a></li>
+                                <li><a href=""></i>Orders</a></li>
+                                <li><a href=""></i>Offers</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="footer-cont">
+                            <h4>Contact Us</h4>
+                            <div class="footer-flex">
+                                <ul>
+                                    <li>
+                                       <a href="fa-solid fa-location-dot"> <i class="fa-solid fa-envelope"></a></i>
+                                        <a href="">aakashthakurisgreat571@gmail.com</a>
+                                    </li>
+                                    <li>
+                                        <a href="fa-solid fa-location-dot"></a><i class="fa-solid fa-phone"></i>
+                                        <a href=""> +977 9762127718</a>
+                                    </li>
+                                    <li>
+                                      <a href="fa-solid fa-location-dot">  <i class="fa-solid fa-location-dot"> </a></i>
+                                        <a href="">Bojepokhari imadol</a>
+                                    </li>
+                                </ul>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="copyrights">
+                <p class=""></p>
+            </div>
+        </footer>
+
+       
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+        crossorigin="anonymous"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
